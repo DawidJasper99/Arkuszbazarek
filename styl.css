@@ -1,0 +1,37 @@
+body{
+    display: flex;
+    flex-direction: column;
+}
+main{
+    display: flex;
+    flex-direction: row;
+}
+*{
+    font-family: georgia;
+}
+header,footer{
+    background-color: forestgreen;
+    color: white;
+    padding: 2px;
+    text-align: center;
+}
+nav{
+    background-color: darkkhaki;
+    height: 150px;
+    overflow: hidden;
+}
+aside,#sekcja{
+    background-color: darkkhaki;
+    width: 50%;
+    height: 400px;
+}
+aside img{
+    padding: 2px;
+    margin: 10px;
+    border: 2px forestgreen dotted;
+    border-radius: 40px;
+}
+p{
+    font-size: 120%;
+    font-style: italic;
+}
